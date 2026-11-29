@@ -1807,6 +1807,12 @@ a.pulse-badge {
         height: 80vh;
         padding: 15px 10px 10px 10px;
     }
+    .gallery-media-container {
+        flex: 1 1 auto !important;
+        height: auto !important;
+        max-height: none !important;
+        min-height: 0 !important;
+    }
     .gallery-nav-btn {
         width: 40px;
         height: 40px;
