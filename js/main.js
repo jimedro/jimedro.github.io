@@ -205,9 +205,9 @@ var testimonialCarousel = function(){
 			});
 		}
 
-		// Detect if we are on main page (handles main.html, root /, QR codes, or URLs with query strings)
+		// Detect if we are on main page (handles index.html, root /, QR codes, or URLs with query strings)
 		var path = window.location.pathname;
-		var isMainPage = path.endsWith("main.html") || path.endsWith("/") || path === "" || path.indexOf("main.html") !== -1;
+		var isMainPage = path.endsWith("index.html") || path.endsWith("/") || path === "" || path.indexOf("index.html") !== -1;
 
 		function checkFlagPrompt() {
 			// Check URL query parameter first (e.g. ?lang=es), otherwise check localStorage
